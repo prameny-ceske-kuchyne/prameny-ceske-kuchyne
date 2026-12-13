@@ -1,0 +1,44 @@
+# Prameny české kuchyně
+
+Cílem tohoto projektu je vytvoření textových verzí starých kuchařských knih
+vydaných především v Českých zemích, bez ohledu na jejich jazyk. Primárním
+sledovaným obdobím je první polovina 19. století. 
+
+## Technologie 
+
+Každá kniha se nachází v podsložce adresáře `books`. Základní souborová struktura každé knihy je následující:
+
+```
+rok_autor_nazev/
+.. Makefile
+.. config.yml
+.. book.bib
+.. pages/
+.. .. nazev_001.md
+```
+
+Tuto strukturu vytvoříme příkazem [pck](https://www.github.com/)
+
+```bash 
+$ pck init <url-knihy-v-cdk>
+```
+
+## Formát souboru pro jednotlivé strany
+
+    ---
+    url: <zdrojová strana v cdk>
+    --- 
+    # Název oddílu
+    ## Název receptu
+    
+    ```cs
+    Text receptu ve formátu cooklang v češtině
+    ```
+
+    Poznámky v češtině
+
+    ```en
+    Anglický překlad ve formátu cooklang
+    ```
+
+    Poznámky v angličtině
