@@ -42,3 +42,9 @@ $ pck init <url-knihy-v-cdk>
     ```
 
     Poznámky v angličtině
+
+## Knihy ke zpracování:
+
+- [Pražská kuchařka, aneb, Co strogiti dnes?](https://www.digitalniknihovna.cz/nkp/uuid/uuid:e4f91260-ffee-11dc-ab4f-000d606f5dc6) 
+- [Wyborná Pražská kuchařská kniha](https://ceskadigitalniknihovna.cz/uuid/uuid:d0a14890-1b74-11dd-ad30-000d606f5dc6?source=nkp)
+
