@@ -17,7 +17,7 @@ rok_autor_nazev/
 .. .. nazev_001.md
 ```
 
-Tuto strukturu vytvoříme příkazem [pck](https://www.github.com/)
+Tuto strukturu vytvoříme příkazem [pck](https://github.com/prameny-ceske-kuchyne/pck-cli)
 
 ```bash 
 $ pck init <url-knihy-v-cdk>
